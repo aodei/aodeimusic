@@ -1,0 +1,22 @@
+--名称
+appname="奥迪音乐"
+--版本号
+appver="1.3"
+--版本
+appcode="2"
+--SDK
+appsdk="19"
+--包名
+packagename="com.aodei.musicAPP"
+--调试模式
+debugmode=false
+--应用权限
+user_permission={
+  "INTERNET",
+  "READ_EXTERNAL_STORAGE",
+  "WRITE_EXTERNAL_STORAGE",
+}
+--跳过编译
+skip_compilation={
+
+}
